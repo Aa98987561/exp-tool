@@ -1,0 +1,19 @@
+{
+  "name": "HK Expense Tracker",
+  "short_name": "HKExpense",
+  "description": "記錄每日支出的香港記賬 PWA，所有資料儲存在本機 LocalStorage。",
+  "theme_color": "#c21807",
+  "background_color": "#ffffff",
+  "display": "standalone",
+  "orientation": "portrait",
+  "scope": "./",
+  "start_url": "./",
+  "lang": "zh-HK",
+  "icons": [
+    {
+      "src": "appicon.png",
+      "type": "image/png",
+      "sizes": "500x500"
+    }
+  ]
+}
